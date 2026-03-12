@@ -1,4 +1,4 @@
-# Annie Ding | Nitarine
+# Annie Ding
 In the process of becoming Game Developer. I have experience creating games in a group setting and am working on solo projects as well. See my projects on [Itch](https://nitarine.itch.io/)!
 
 I am currently studying both Computing Science and Art and Design at the University of Alberta.
@@ -6,10 +6,10 @@ I am currently studying both Computing Science and Art and Design at the Univers
 # Skills
 ## Languages
 - Python
-- C
 - C#
 - C++
 - Java
+- C
 - Rars Assembly
 
 ## Database
@@ -18,13 +18,13 @@ I am currently studying both Computing Science and Art and Design at the Univers
 
 ## Tools/Software
 - Unity
-- Blender
-- RenPy
-- Adobe Indesign
+- Adobe InDesign
+- Krita
 - Adobe Illustrator
 - Adobe Premiere Pro
 - Adobe Photoshop
-- Krita
+- Blender
+- RenPy
 
 
 # Contact Information
