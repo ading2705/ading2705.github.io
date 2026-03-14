@@ -10,6 +10,7 @@ Para-Socialite is a WebGL game available on Itch.io made as a project for the Uo
 <img width="500" height="" alt="Screenshot 2026-03-12 164714" src="https://github.com/user-attachments/assets/bf261313-a5ac-4db3-b4f8-0f6d574b6bd2" />
 <img width="500" height="" alt="Screenshot 2026-03-12 164811" src="https://github.com/user-attachments/assets/a6d5d525-03e5-4c1f-abc8-f91dcf65662a" />
 <img width="500" height="" alt="Screenshot 2026-03-12 165039" src="https://github.com/user-attachments/assets/a71d5db2-6add-4a74-bd1c-c2610254d3fc" />
+
 As a primary programmer for this game, I worked on the following aspects:
 - Narrative scenes
 - Dialogue systems with branching options
